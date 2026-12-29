@@ -1,0 +1,6 @@
+{
+  "name": "CoachFlow – Coaching Institute Management & Admission CRM",
+  "description": "Multi-tenant SaaS platform by ScaleStack Technologies for coaching institutes to manage enquiries, admission pipelines, students, fees, courses, batches, attendance, timetables, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
